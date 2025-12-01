@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практическое занятие 3</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="page">
+  <header class="header">
+    <div class="header__logo">Fomin Vladimir</div>
+    <nav class="header__nav nav">
+      <ul class="nav__list">
+        <li class="nav__item nav__item"><a class="nav__link" href="#about">О нас</a></li>
+        <li class="nav__item"><a class="nav__link" href="#services">Услуги</a></li>
+        <li class="nav__item"><a class="nav__link" href="#portfolio">Портфолио</a></li>
+        <li class="nav__item"><a class="nav__link" href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <p class="hero__label">Практическое занятие 3</p>
+        <h1 class="hero__title">Стилизация страницы по методологии БЭМ</h1>
+        <p class="hero__text">Единый подход к именованию классов, работа с типографикой и интерактивностью элементов.</p>
+        <div class="hero__actions">
+          <button class="button button--primary">Запустить проект</button>
+          <button class="button button--ghost" disabled>Недоступно</button>
+        </div>
+      </div>
+      <div class="hero__panel">
+        <div class="hero__badge">CSS</div>
+        <div class="hero__card interactive-card section-highlight">
+          <h3 class="hero__card-title">Цель</h3>
+          <p class="hero__card-text">Закрепить навыки стилизации, состояний и работы с якорями.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="about">
+      <div class="section__header">
+        <p class="section__eyebrow">О проекте</p>
+        <h2 class="section__title">Выбранная методология — БЭМ</h2>
+        <p class="section__description">Блоки независимы, элементы не живут отдельно от блоков, модификаторы меняют внешний вид или состояние.</p>
+      </div>
+      <div class="section__content section__content--grid">
+        <article class="card card--featured">
+          <h3 class="card__title">Блок</h3>
+          <p class="card__text">Самостоятельная сущность интерфейса. Пример: <code>header</code>, <code>card</code>, <code>nav</code>.</p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Элемент</h3>
+          <p class="card__text">Составная часть блока. Пример: <code>header__logo</code>, <code>card__title</code>.</p>
+        </article>
+        <article class="card">
+          <h3 class="card__title">Модификатор</h3>
+          <p class="card__text">Изменяет внешний вид или состояние: <code>nav__item--active</code>, <code>card--featured</code>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section__header">
+        <p class="section__eyebrow">Услуги</p>
+        <h2 class="section__title">Что реализовано на странице</h2>
+        <p class="section__description">Композиция блоков, работа с типографикой, интерактивные состояния и навигация по якорям.</p>
+      </div>
+      <div class="section__content section__content--grid">
+        <article class="card interactive-card">
+          <h3 class="card__title">Типографика</h3>
+          <p class="card__text">Подключен шрифт Inter, настроены размеры заголовков, текст и межстрочные интервалы.</p>
+        </article>
+        <article class="card interactive-card">
+          <h3 class="card__title">Интерактивность</h3>
+          <p class="card__text">Для ссылок и кнопок описаны состояния <code>:hover</code>, <code>:focus</code>, <code>:active</code>, <code>:disabled</code>.</p>
+        </article>
+        <article class="card interactive-card">
+          <h3 class="card__title">Навигация</h3>
+          <p class="card__text">Меню ведет к секциям с id. Для якорей настроена плавная прокрутка.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--light" id="portfolio">
+      <div class="section__header">
+        <p class="section__eyebrow">Портфолио</p>
+        <h2 class="section__title">Карточки с эффектами</h2>
+        <p class="section__description">Карточки при наведении поднимаются и отбрасывают тень, демонстрируя работающие состояния.</p>
+      </div>
+      <div class="section__content section__content--grid section__content--wide">
+        <article class="card card--gallery interactive-card">
+          <h3 class="card__title">Лендинг</h3>
+          <p class="card__text">Геро-секция, кнопки с модификаторами, сетка преимуществ.</p>
+        </article>
+        <article class="card card--gallery interactive-card">
+          <h3 class="card__title">Дашборд</h3>
+          <p class="card__text">Активные пункты меню выделяются модификатором <code>--active</code>.</p>
+        </article>
+        <article class="card card--gallery interactive-card">
+          <h3 class="card__title">Интернет-магазин</h3>
+          <p class="card__text">Карточки товаров используют элементы <code>__title</code>, <code>__price</code>, <code>__cta</code>.</p>
+        </article>
+        <article class="card card--gallery interactive-card">
+          <h3 class="card__title">Блог</h3>
+          <p class="card__text">Интерактивные превью статей со ссылками и плавными hover-эффектами.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section__header">
+        <p class="section__eyebrow">Контакты</p>
+        <h2 class="section__title">Свяжитесь с нами</h2>
+        <p class="section__description">Заполните форму или напишите письмо — отработаны стили для полей и кнопок.</p>
+      </div>
+      <div class="section__content section__content--split">
+        <form class="form">
+          <label class="form__field">
+            <span class="form__label">Имя</span>
+            <input class="form__input" type="text" name="name" placeholder="Ваше имя" required>
+          </label>
+          <label class="form__field">
+            <span class="form__label">Email</span>
+            <input class="form__input" type="email" name="email" placeholder="name@example.com" required>
+          </label>
+          <label class="form__field">
+            <span class="form__label">Сообщение</span>
+            <textarea class="form__input form__input--textarea" name="message" rows="4" placeholder="Что вас интересует?"></textarea>
+          </label>
+          <div class="form__actions">
+            <button class="button button--primary" type="submit">Отправить</button>
+          </div>
+        </form>
+        <div class="contact-card card card--featured section-highlight">
+          <h3 class="card__title">Как мы работаем</h3>
+          <ul class="contact-card__list">
+            <li class="contact-card__item">Анализируем задачу и подбираем подходящие методологии.</li>
+            <li class="contact-card__item">Верстаем семантическую структуру и настраиваем стили.</li>
+            <li class="contact-card__item">Проверяем доступность и интерактивность элементов.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__text">Практическое занятие 3 · БЭМ · 2025</p>
+    <a class="footer__link" href="#hero">Вернуться наверх</a>
+  </footer>
+</body>
+</html>
